@@ -92,6 +92,14 @@ footer{background:#fff;color:#171a1c;border-top:1px solid #171a1c15}footer p,foo
 .projects.section{padding-left:4%;padding-right:4%}.projects .project-grid{gap:36px 24px}.projects .project .project-photo{transition:transform .45s ease,box-shadow .45s ease;transform:none}.projects .project:hover .project-photo{transform:scale(1.025);box-shadow:0 20px 45px #0004;z-index:2}.projects .project:hover .project-photo img{transform:scale(1.035)}.projects .project .project-photo:after{display:none}.projects .project .project-info{min-height:90px;padding:18px 0}.director-photo{height:780px}
 @media(max-width:800px){.public-intro-copy,.public-strengths{grid-template-columns:1fr}.public-intro-copy{gap:20px}.public-strengths{gap:16px}.municipal-heading{align-items:flex-start}.municipality{width:195px}.municipal-heading h2{max-width:65%}.projects.section{padding-left:5%;padding-right:5%}}
 @media(prefers-reduced-motion:reduce){.municipal-track{animation:none}.municipal-window{overflow-x:auto}.municipal-group[aria-hidden]{display:none}.projects .project:hover .project-photo,.projects .project:hover .project-photo img{transform:none}.municipal-pause{display:none}}
+/* Transições entre seções */
+#conteudo{--section-fade:clamp(48px,8vw,100px)}
+.gateway-proof{background-image:linear-gradient(to bottom,#f3f0e9,transparent 20px)}
+.about{border-top-color:transparent;background-image:linear-gradient(to bottom,#f1eee6,transparent var(--section-fade)),linear-gradient(to top,#15191c,transparent var(--section-fade))}
+.curated-gallery{background-image:linear-gradient(to bottom,#15191c,transparent var(--section-fade))}
+.process{background-image:linear-gradient(to bottom,#111315,transparent var(--section-fade)),linear-gradient(to top,#e9e9e4,transparent var(--section-fade))}
+.director-photo,.contact-photo{mask-image:linear-gradient(to bottom,transparent,#000 48px,#000 calc(100% - 48px),transparent)}
+#conteudo + footer{border-top-color:transparent;background-image:linear-gradient(to bottom,#e9e9e4,transparent 40px)}
 </style></head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
