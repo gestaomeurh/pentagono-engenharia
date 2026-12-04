@@ -109,6 +109,7 @@ footer{background:#fff;color:#171a1c;border-top:1px solid #171a1c15}footer p,foo
 .curated-gallery .portfolio-group .project-grid{margin-top:0}
 .curated-gallery .project-info h4{margin:0;font-weight:inherit}
 @media(min-width:1050px){.curated-gallery .portfolio-group .project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.whatsapp-float{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:40;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#087e46;color:#fff;box-shadow:0 5px 20px #0004}.whatsapp-float:hover{background:#066438}.whatsapp-float:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #087e46}
 </style></head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -203,4 +204,5 @@ if(heroVideo){
 }
 
 const municipalPause=document.querySelector('.municipal-pause');if(municipalPause)municipalPause.addEventListener('click',()=>{const paused=municipalPause.closest('.municipalities').classList.toggle('is-paused');municipalPause.setAttribute('aria-pressed',String(paused));municipalPause.textContent=paused?'Retomar movimento':'Pausar movimento'});
-</script></body></html>
+</script><a class="whatsapp-float" href="https://wa.me/557436412436?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pent%C3%A1gono%20Engenharia%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20voc%C3%AAs." target="_blank" rel="noopener noreferrer" aria-label="Conversar com a Pentágono no WhatsApp"><svg viewBox="0 0 24 24" width="31" height="31" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M21.5 11.8a9.5 9.5 0 0 1-14 8.4L2.5 21.5l1.3-4.8a9.5 9.5 0 1 1 17.7-4.9Z"/><path fill="currentColor" d="M8.3 6.9c.3-.1.6-.1.8.3l1 2.1c.1.3 0 .5-.2.7l-.6.7c.7 1.4 1.7 2.4 3.2 3.1l.7-.9c.2-.2.4-.3.7-.2l2.1 1c.3.1.4.3.4.6-.1 1.2-1 2-2.1 2-2.7-.1-5.9-2.5-7-5.3-.6-1.5-.6-3.4 1-4.1Z"/></svg></a>
+</body></html>
